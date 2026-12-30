@@ -5,7 +5,7 @@
 'use strict';
 
 // numer wersji widoczny w zielonym pasku; podbijać razem z ?v= w index.html i CACHE w sw.js
-const WERSJA = 9;
+const WERSJA = 10;
 
 const $ = (s) => document.querySelector(s);
 document.querySelectorAll('[data-wersja]').forEach((el) => { el.textContent = 'v' + WERSJA; });
@@ -161,7 +161,7 @@ function rysujListe() {
         <button data-a="kadr" aria-label="Popraw kadr">✂️</button>
         <button data-a="obroc" aria-label="Obróć">↻</button>
         <button data-a="usun" aria-label="Usuń">🗑</button>
-        <button data-a="prawo" aria-label="Przesuń dalej" ${i === n - 1 ? 'disabled' : ''}>▶</button>
+        <button data-a="prawo" aria-label="Przesuń dalej" ${i === n - 1 ? 'disabled' : ''}>▸</button>
       </div>`;
     el.querySelector('img').src = s.mini;
     // dotknięcie strony = zaznacz / odznacz; kadr poprawia się nożyczkami ✂️
